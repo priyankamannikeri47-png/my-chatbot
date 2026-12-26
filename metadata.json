@@ -1,0 +1,6 @@
+{
+  "name": "AIVO AI",
+  "description": "Think Smarter. Explore Further. A modern, modular AI chatbot platform with streaming conversations, knowledge context, and pluggable LLM, database, and vector adapters.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
